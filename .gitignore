@@ -1,0 +1,7 @@
+venv/
+*.pt
+*.onnx
+*.mp4
+*.log
+__pycache__/
+alerts/
